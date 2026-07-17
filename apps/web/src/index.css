@@ -1,0 +1,11 @@
+html {
+  background: #f8fafc;
+}
+
+body {
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
